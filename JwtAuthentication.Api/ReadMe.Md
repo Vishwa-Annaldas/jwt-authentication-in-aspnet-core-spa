@@ -1,5 +1,6 @@
-﻿JWT Authentication in ASP.NET Core .NET 9
-To add JWT authentication in ASP.NET Core .NET 9: install Microsoft.AspNetCore.Authentication.JwtBearer (10.0.0), generate a signed token on login with JsonWebTokenHandler (the modern replacement for JwtSecurityTokenHandler), register the JWT scheme with AddAuthentication().AddJwtBearer(...) and set the TokenValidationParameters (issuer, audience, signing key, lifetime), then call app.UseAuthentication() and app.UseAuthorization() and protect routes with .RequireAuthorization(). The client sends the token on every request in the Authorization: Bearer <token> header.
+﻿JWT Authentication in ASP.NET Core .NET
+
+To add JWT authentication in ASP.NET Core .NET - install Microsoft.AspNetCore.Authentication.JwtBearer, generate a signed token on login with JsonWebTokenHandler (the modern replacement for JwtSecurityTokenHandler), register the JWT scheme with AddAuthentication().AddJwtBearer(...) and set the TokenValidationParameters (issuer, audience, signing key, lifetime), then call app.UseAuthentication() and app.UseAuthorization() and protect routes with .RequireAuthorization(). The client sends the token on every request in the Authorization: Bearer <token> header.
 
 This guide covers user registration and login with ASP.NET Core Identity, role-based authorization, and the security practices that actually matter. Refresh tokens are a topic of their own - I cover those in a separate article.
 
